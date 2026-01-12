@@ -1,0 +1,368 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Facebook
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Helvetica&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Helvetica', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-[#18191a] text-[#e4e6eb]">
+  <div class="flex flex-col min-h-screen">
+   <!-- INI BAGIAN NAVBAR -->
+   <nav class="flex items-center justify-between px-4 py-2 bg-[#242526] border-b border-[#3a3b3c]">
+    <div class="flex items-center space-x-3">
+     <div class="flex items-center justify-center w-10 h-10 rounded-full bg-[#1877f2]">
+      <i class="fab fa-facebook-f text-white text-xl">
+      </i></div>
+     
+     <div class="relative">
+      <input class="bg-[#3a3b3c] rounded-full pl-10 pr-4 py-2 text-[#b0b3b8] text-sm w-48 sm:w-64 focus:outline-none focus:ring-2 focus:ring-[#1877f2]" placeholder="Search Facebook" type="text"/>
+      <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-[#b0b3b8] text-sm">
+      </i> </div></div>
+    
+    <ul aria-label="Primary navigation" class="hidden sm:flex items-center space-x-6 text-[#b0b3b8] text-xl">
+     <li>
+      <a aria-current="page" class="text-[#1877f2] border-b-4 border-[#1877f2] pb-2 flex items-center" href="#">
+       <i class="fas fa-home">
+       </i></a></li>
+      
+     <li>
+      <a class="hover:text-white" href="#">
+       <i class="fas fa-tv">
+       </i> </a></li>
+     
+     <li>
+      <a class="hover:text-white" href="#">
+       <i class="fas fa-store">
+       </i></li></a>
+      
+     <li>
+      <a class="hover:text-white" href="#">
+       <i class="fas fa-users">
+       </i> </a></li>
+     
+     <li>
+      <a class="hover:text-white" href="#">
+       <i class="fas fa-gamepad">
+       </i>
+      </a>
+     </li>
+    </ul>
+
+    <div class="flex items-center space-x-3">
+     <img alt="Profile picture of wnata" class="w-8 h-8 rounded-full object-cover" height="32" src="Cuplikan layar 2025-05-13 160242.png" width="32"/>
+     <span class="text-[#e4e6eb] font-semibold text-sm hidden sm:block">
+     wnata
+     </span>
+     <button aria-label="Add" class="w-8 h-8 rounded-full hover:bg-[#3a3b3c] flex items-center justify-center">
+      <i class="fas fa-plus text-[#e4e6eb]">
+      </i>
+     </button>
+     <button aria-label="Messenger" class="w-8 h-8 rounded-full hover:bg-[#3a3b3c] flex items-center justify-center">
+      <i class="fab fa-facebook-messenger text-[#e4e6eb]">
+      </i>
+     </button>
+     <button aria-label="Notifications" class="w-8 h-8 rounded-full hover:bg-[#3a3b3c] flex items-center justify-center">
+      <i class="fas fa-bell text-[#e4e6eb]">
+      </i>
+     </button>
+     <button aria-label="Account menu" class="w-8 h-8 rounded-full hover:bg-[#3a3b3c] flex items-center justify-center">
+      <i class="fas fa-caret-down text-[#e4e6eb]">
+      </i>
+     </button>
+    </div>
+   </nav>
+   <!-- Main Content -->
+   <main class="flex flex-1 overflow-hidden">
+    <!-- MENU KIRI-->
+    <aside class="hidden md:flex flex-col w-64 bg-[#242526] p-4 space-y-6 overflow-y-auto">
+     <div class="flex items-center space-x-3">
+      <img alt="Profile wnata" class="w-10 h-10 rounded-full object-cover" height="40" src="Cuplikan layar 2025-05-13 160242.png" width="40"/>
+      <span class="text-[#e4e6eb] font-semibold text-sm">
+       wnata
+      </span>
+     </div>
+     <nav class="flex flex-col space-y-4 text-[#b0b3b8] text-sm">
+      <a class="flex items-center space-x-3 hover:bg-[#3a3b3c] rounded-lg px-3 py-2" sr href="#">
+       <i class="fas fa-play text-[#2d88ff] text-lg">
+       </i>
+       <span>
+        Watch
+       </span>
+      </a>
+      <a class="flex items-center space-x-3 hover:bg-[#3a3b3c] rounded-lg px-3 py-2" href="#">
+       <i class="fas fa-calendar-alt text-[#f3425f] text-lg">
+       </i>
+       <span>
+        Events
+       </span>
+      </a>
+      <a class="flex items-center space-x-3 hover:bg-[#3a3b3c] rounded-lg px-3 py-2" href="#">
+       <i class="fas fa-user-friends text-[#2d88ff] text-lg">
+       </i>
+       <span>
+        Friends
+       </span>
+      </a>
+      <a class="flex items-center space-x-3 hover:bg-[#3a3b3c] rounded-lg px-3 py-2" href="#">
+       <i class="fas fa-clock text-[#2d88ff] text-lg">
+       </i>
+       <span>
+        Memories
+       </span>
+      </a>
+      <button class="w-full bg-[#3a3b3c] rounded-md py-2 text-[#b0b3b8] text-sm font-semibold">
+       See More
+       <i class="fas fa-chevron-down ml-1">
+       </i>
+      </button>
+     </nav>
+     <section>
+      <h2 class="text-[#e4e6eb] font-semibold mb-3 text-sm">
+       Shortcuts
+      </h2>
+       <li class="flex items-center space-x-3">
+        <img alt="Mountain landscape icon representing Weekend Trips shortcut" class="w-7 h-7 rounded-full object-cover" height="28" src="https://storage.googleapis.com/a1aa/image/398f7e22-cf18-4e9c-1baa-781d2e6cb919.jpg" width="28"/>
+        <span>
+         Weekend Trips
+        </span>
+       </li>
+       <button class="w-full bg-[#3a3b3c] rounded-md py-2 text-[#b0b3b8] text-sm font-semibold mt-2">
+        See More
+        <i class="fas fa-chevron-down ml-1">
+        </i>
+       </button>
+      </ul>
+     </section>
+    </aside>
+    <!-- Center Content -->
+    <section class="flex-1 overflow-y-auto p-4 space-y-6 max-w-3xl mx-auto" style="scrollbar-width: none;">
+     <!-- Stories -->
+     <div class="flex space-x-3 overflow-x-auto scrollbar-hide pb-2">
+      <div class="relative w-24 h-40 rounded-xl overflow-hidden cursor-pointer flex-shrink-0">
+       <img alt="Woman smiling in coral shirt at cafe, Add to Story" class="w-full h-full object-cover" height="160" src="Cuplikan layar 2025-05-13 153309.png" width="96"/>
+       <div class="absolute top-2 left-2 w-8 h-8 rounded-full bg-[#3a3b3c] border-4 border-white flex items-center justify-center text-white text-2xl font-bold">
+        +
+       </div>
+       <div class="absolute bottom-2 left-2 text-white text-xs font-semibold">
+        Add to Story
+       </div>
+      </div>
+      <!-- Story Dimas Udin -->
+<div onclick="openStory('Cuplikan layar 2025-06-27 151050.png', 'Dimas Udin')" 
+     class="relative w-24 h-40 rounded-xl overflow-hidden cursor-pointer flex-shrink-0">
+  <img src="Cuplikan layar 2025-06-27 151050.png" class="w-full h-full object-cover"/>
+  <img src="Cuplikan layar 2025-01-29 005438.png" class="absolute top-2 left-2 w-8 h-8 rounded-full border-2 border-[#1877f2] object-cover"/>
+  <div class="absolute bottom-2 left-2 text-white text-xs font-semibold">Dimas Udin</div>
+</div>
+
+<!-- Story Ilmi -->
+<div onclick="openStory('Cuplikan layar 2025-06-07 191143.png', 'ilmi')" 
+     class="relative w-24 h-40 rounded-xl overflow-hidden cursor-pointer flex-shrink-0">
+  <img src="Cuplikan layar 2025-06-07 191143.png" class="w-full h-full object-cover"/>
+  <img src="Cuplikan layar 2024-10-03 182831.png" class="absolute top-2 left-2 w-8 h-8 rounded-full border-2 border-[#1877f2] object-cover"/>
+  <div class="absolute bottom-2 left-2 text-white text-xs font-semibold">ilmi</div>
+</div>
+
+<!-- Story Lapet -->
+<div onclick="openStory('Cuplikan layar 2025-06-07 210340.png', 'Lapet')" 
+     class="relative w-24 h-40 rounded-xl overflow-hidden cursor-pointer flex-shrink-0">
+  <img src="Cuplikan layar 2025-06-07 210340.png" class="w-full h-full object-cover"/>
+  <img src="Cuplikan layar 2025-07-25 212043.png" class="absolute top-2 left-2 w-8 h-8 rounded-full border-2 border-[#1877f2] object-cover"/>
+  <div class="absolute bottom-2 left-2 text-white text-xs font-semibold">Lapet</div>
+</div>
+
+<!-- Story Dudung -->
+<div onclick="openStory('Cuplikan layar 2025-06-08 235818.png', 'Dudung')" 
+     class="relative w-24 h-40 rounded-xl overflow-hidden cursor-pointer flex-shrink-0">
+  <img src="Cuplikan layar 2025-06-08 235818.png" class="w-full h-full object-cover"/>
+  <img src="Cuplikan layar 2025-06-09 000020.png" class="absolute top-2 left-2 w-8 h-8 rounded-full border-2 border-[#1877f2] object-cover"/>
+  <div class="absolute bottom-2 left-2 text-white text-xs font-semibold">Dudung</div>
+</div>
+
+      <button aria-label="Scroll stories right" class="flex items-center justify-center w-8 h-8 rounded-full bg-[#3a3b3c] text-white self-center flex-shrink-0">
+       <i class="fas fa-chevron-right">
+       </i>
+      </button>
+     </div>
+     <!-- Post creation box -->
+     <section class="bg-[#242526] rounded-lg p-3 flex flex-col space-y-3 max-w-3xl">
+      <div class="flex items-center space-x-3">
+       <img alt="Profile picture of Josephine" class="w-10 h-10 rounded-full object-cover" height="40" src="Cuplikan layar 2025-05-13 160242.png" width="40"/>
+       <input class="flex-1 bg-[#3a3b3c] rounded-full py-2 px-4 text-[#b0b3b8] text-sm focus:outline-none" placeholder="What's on your mind, Wnata?" type="text"/>
+      </div>
+      <div class="flex justify-around border-t border-[#3a3b3c] pt-2 text-xs text-[#b0b3b8]">
+       <button class="flex items-center space-x-2 hover:bg-[#3a3b3c] rounded-md px-3 py-1 font-semibold text-[#42b72a]">
+        <i class="fas fa-video">
+        </i>
+        <span>
+         Photo/Video
+        </span>
+       </button>
+       <button class="flex items-center space-x-2 hover:bg-[#3a3b3c] rounded-md px-3 py-1 font-semibold text-[#2d88ff]">
+        <i class="fas fa-user-friends">
+        </i>
+        <span>
+         Tag Friends
+        </span>
+       </button>
+       <button class="flex items-center space-x-2 hover:bg-[#3a3b3c] rounded-md px-3 py-1 font-semibold text-[#f7b928]">
+        <i class="far fa-smile">
+        </i>
+        <span>
+         Feeling/Activity
+        </span>
+       </button>
+      </div>
+     </section>
+     <!-- Post -->
+     <article aria-label="Post by Lapet" class="bg-[#242526] rounded-lg p-4 max-w-3xl space-y-3">
+      <header class="flex items-center justify-between">
+       <div class="flex items-center space-x-3">
+        <img alt="Profile picture of Lapet" class="w-10 h-10 rounded-full object-cover" height="40" src="Cuplikan layar 2025-07-25 212043.png" width="40"/>
+        <div class="flex flex-col text-sm">
+         <span class="text-[#e4e6eb] font-semibold">
+          Lapet
+         </span>
+         <span class="text-[#b0b3b8]">
+          5 hours ·
+          <i class="fas fa-globe-americas">
+          </i>
+         </span>
+        </div>
+       </div>
+       <button aria-label="Post options" class="text-[#b0b3b8] hover:text-white">
+        <i class="fas fa-ellipsis-h">
+        </i>
+       </button>
+      </header>
+      <p class="text-[#e4e6eb] text-sm">
+       ADMIN YAPPING
+      </p>
+      <img alt="ROBLOX" class="w-full rounded-lg object-cover" height="300" src="Cuplikan layar 2025-06-07 210340.png" width="600"/>
+     </article>
+    </section>
+    <!-- Right Sidebar -->
+    <aside class="hidden lg:flex flex-col w-80 bg-[#242526] p-4 space-y-6 overflow-y-auto">
+     <!-- Sponsored -->
+     <section>
+      <h2 class="text-[#e4e6eb] font-semibold mb-3 text-sm">
+       Sponsored
+      </h2>
+      <div class="flex items-start space-x-3">
+       <div class="flex items-center justify-center w-8 h-8 rounded-full bg-[#f3425f] text-white text-lg flex-shrink-0">
+        <i class="jandel">
+        </i>
+       </div>
+       <div class="flex flex-col text-[#b0b3b8] text-xs">
+        <span class="font-semibold text-[#e4e6eb] text-sm">
+         Grow a garden
+        </span>
+        <p>
+         Map roblox ter GGWP
+        </p>
+        <img alt="Grow a garden" class="mt-2 rounded-lg object-cover" src="growagarden-1747688567733.webp" width="300"/>
+       </div>
+      </div>
+     </section>
+     <!-- Birthdays -->
+     <section>
+      <h2 class="text-[#e4e6eb] font-semibold mb-3 text-sm">
+       Birthdays
+      </h2>
+      <div class="flex items-center space-x-2 text-[#b0b3b8] text-xs">
+       <i class="fas fa-gift text-[#2d88ff] text-lg">
+       </i>
+       <p>
+        <span class="font-semibold text-[#e4e6eb]">
+         Lapet, Dimaz udin and 2 others
+        </span>
+        have birthdays today
+       </p>
+      </div>
+     </section>
+     <!-- Contacts -->
+     <section>
+      <h2 class="text-[#e4e6eb] font-semibold mb-3 text-sm">
+       Contacts
+      </h2>
+      <ul class="flex flex-col space-y-4 text-[#b0b3b8] text-sm">
+       <li class="flex items-center space-x-3">
+        <img alt="Profile Lapet" class="w-8 h-8 rounded-full object-cover border-2 border-[#1877f2]" height="32" src="Cuplikan layar 2025-07-25 212043.png" width="32"/>
+        <span>
+         Lapet
+        </span>
+       </li>
+       <li class="flex items-center space-x-3">
+        <img alt="Profile dimaz udin" class="w-8 h-8 rounded-full object-cover border-2 border-[#1877f2]" height="32" src="Cuplikan layar 2025-01-29 005438.png" width="32"/>
+        <span>
+         Dimaz udin
+        </span>
+        <span class="w-3 h-3 bg-[#42b72a] rounded-full border-2 border-[#242526]" title="Online">
+        </span>
+       </li>
+       <li class="flex items-center space-x-3">
+        <img alt="Profile ilmi" class="w-8 h-8 rounded-full object-cover border-2 border-[#1877f2]" height="32" src="Cuplikan layar 2024-10-03 182831.png" width="32"/>
+        <span>
+         ilmi
+        </span>
+       </li>
+       <li class="flex items-center space-x-3">
+        <img alt="Profile dudung" class="w-8 h-8 rounded-full object-cover border-2 border-[#1877f2]" height="32" src="Cuplikan layar 2025-06-09 000020.png" width="32"/>
+        <span>
+         Dudung
+        </span>
+       </li>
+       <li class="flex items-center space-x-3">
+        <img alt="Profile wnata" class="w-8 h-8 rounded-full object-cover border-2 border-[#1877f2]" height="32" src="Cuplikan layar 2025-05-13 160242.png" width="32"/>
+        <span>
+        wnata
+        </span>
+       </li>
+      </ul>
+     </section>
+    </aside>
+   </main>
+  </div>
+ <!-- MODAL STORY -->
+<div id="storyModal" class="fixed inset-0 bg-black bg-opacity-90 hidden items-center justify-center z-50">
+  <div class="relative w-full max-w-3xl"> <!-- lebih lebar -->
+    <!-- Tombol close -->
+    <button onclick="closeStory()" 
+            class="absolute top-2 right-2 bg-[#3a3b3c] text-white p-2 rounded-full z-50">✕</button>
+    
+    <!-- Gambar Story -->
+    <img id="storyImage" src="" alt="Story" 
+         class="w-full max-h-[90vh] object-contain rounded-lg"/>
+    
+    <!-- Nama -->
+    <div id="storyName" class="text-white text-center mt-4 text-lg font-semibold"></div>
+  </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+  function openStory(image, name) {
+    document.getElementById("storyImage").src = image;
+    document.getElementById("storyName").innerText = name;
+    document.getElementById("storyModal").classList.remove("hidden");
+    document.getElementById("storyModal").classList.add("flex");
+  }
+
+  function closeStory() {
+    document.getElementById("storyModal").classList.remove("flex");
+    document.getElementById("storyModal").classList.add("hidden");
+  }
+</script>
+
+ </body>
+</html>

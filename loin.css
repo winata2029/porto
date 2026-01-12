@@ -1,0 +1,36 @@
+body {
+  font-family: arial, sans-serif;
+  background-image: url(https://4kwallpapers.com/images/wallpapers/neon-retrowave-art-3840x2160-16098.jpg);
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.log {
+  color: rgb(255, 255, 255);
+    background: rgba(255, 18, 148, 0.388);
+    padding: 20px;
+    border-radius:10px;
+    box-shadow: 0px 0px 10px rgb(183, 0, 255);
+    width: 300px;
+    text-align: center;
+}
+.log input{
+    border: rgb(255, 255, 255);
+    border-radius: 2px;
+    width: 90%;
+    padding:7px;
+}
+.log button{
+  background-color: rgb(219, 50, 208);
+  border-radius: 5px;
+  padding: 7px;
+  margin-left: 15px;
+  border: none;
+  box-shadow: 0px 0px 10px rgb(255, 254, 254);
+  cursor: grab;
+}
+.log button:hover{
+  background-color: aliceblue;
+}
